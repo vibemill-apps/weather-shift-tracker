@@ -26,7 +26,7 @@ function StatCard({
 }) {
   const toneMap: Record<string, { ring: string; text: string; bg: string }> = {
     indigo: {
-      ring: 'ring-indigo-500/20',
+      ring: 'ring-indigo-600/20',
       text: 'text-indigo-200',
       bg: 'bg-indigo-500/10',
     },
