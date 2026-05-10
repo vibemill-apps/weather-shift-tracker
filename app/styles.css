@@ -1,0 +1,25 @@
+/* Tailwind handles the majority of styling. This file exists for extensibility and custom polish. */
+
+:root {
+  color-scheme: dark;
+}
+
+/* Optional subtle grain for a dashboard feel */
+body {
+  background: radial-gradient(1200px 600px at 20% -10%, rgba(99, 102, 241, 0.22), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(245, 158, 11, 0.16), transparent 55%),
+    radial-gradient(900px 500px at 60% 10%, rgba(244, 63, 94, 0.12), transparent 55%),
+    #070A12;
+}
+
+@keyframes floaty {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
